@@ -4,6 +4,15 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Virunpon Kaewraparounghirun — IT Manager & Security</title>
+<meta name="description" content="IT Manager & IT Security Professional — 15+ years in IT infrastructure, ISO/IEC 27001, and cybersecurity governance. Based in Bangkok, Thailand.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Virunpon Kaewraparounghirun — IT Manager & IT Security">
+<meta property="og:description" content="15+ years in IT infrastructure, ISO/IEC 27001, and cybersecurity governance. Based in Bangkok, Thailand.">
+<meta property="og:image" content="./og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Virunpon Kaewraparounghirun — IT Manager & IT Security">
+<meta name="twitter:description" content="15+ years in IT infrastructure, ISO/IEC 27001, and cybersecurity governance.">
+<meta name="twitter:image" content="./og-image.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Sans+Thai:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -262,6 +271,58 @@
   @media (prefers-reduced-motion: reduce){
     html{ scroll-behavior: auto; }
   }
+
+  /* ---------- Terminal line ---------- */
+  .terminal-line{
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 14px;
+    color: var(--accent);
+    margin-top: 22px;
+    min-height: 20px;
+  }
+  .terminal-line .prompt{ color: var(--text-muted); margin-right: 8px; }
+  .terminal-line .cursor{
+    display: inline-block;
+    margin-left: 2px;
+    animation: blink 1s step-end infinite;
+  }
+  @keyframes blink{ 50%{ opacity: 0; } }
+
+  /* ---------- CV download button ---------- */
+  .btn-download{
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 26px;
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 13px;
+    color: var(--text);
+    background: var(--surface);
+    border: 1px solid var(--accent-dim);
+    border-radius: 5px;
+    padding: 9px 16px;
+    text-decoration: none;
+    transition: border-color 0.15s, background 0.15s;
+  }
+  .btn-download:hover{
+    border-color: var(--accent);
+    background: var(--surface-2);
+    text-decoration: none;
+  }
+
+  /* ---------- Scroll reveal ---------- */
+  .reveal{
+    opacity: 0;
+    transform: translateY(18px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+  }
+  .reveal.visible{
+    opacity: 1;
+    transform: translateY(0);
+  }
+  @media (prefers-reduced-motion: reduce){
+    .reveal{ opacity: 1; transform: none; transition: none; }
+  }
 </style>
 </head>
 <body>
@@ -284,17 +345,19 @@
       <div class="eyebrow">IT Manager &amp; IT Security</div>
       <h1>Virunpon Kaewraparounghirun</h1>
       <p class="role i18n" data-th="ผู้บริหารงานด้าน &lt;strong&gt;IT Operations และ IT Security&lt;/strong&gt; ที่เน้นการวางระบบให้มั่นคง ตรวจสอบได้ และพร้อมรับการเปลี่ยนแปลง — ดูแลตั้งแต่ทีมงานไปจนถึงมาตรฐานความปลอดภัยระดับองค์กร" data-en="An &lt;strong&gt;IT Operations and IT Security&lt;/strong&gt; leader focused on building infrastructure that is resilient, auditable, and ready for change — from team leadership to enterprise-grade security standards.">ผู้บริหารงานด้าน <strong>IT Operations และ IT Security</strong> ที่เน้นการวางระบบให้มั่นคง ตรวจสอบได้ และพร้อมรับการเปลี่ยนแปลง — ดูแลตั้งแต่ทีมงานไปจนถึงมาตรฐานความปลอดภัยระดับองค์กร</p>
+          <div class="terminal-line"><span class="prompt">$</span><span id="typedText"></span><span class="cursor">▍</span></div>
+          <a class="btn-download" href="./VIRUNPON_K_CV_updated.pdf" download>⬇ Download CV (PDF)</a>
         </div>
       </div>
     </section>
 
-    <section class="about">
+    <section class="about reveal">
       <div class="section-label i18n" data-th="เกี่ยวกับผม" data-en="About">เกี่ยวกับผม</div>
       <p class="i18n" data-th="IT Manager และ IT Security Professional ที่มีประสบการณ์กว่า 15 ปี ด้านการบริหารโครงสร้างพื้นฐาน IT, การกำกับดูแลความปลอดภัยไซเบอร์ (Cybersecurity Governance) และงานปฏิบัติการด้านเทคนิค มีผลงานที่โดดเด่นในการนำองค์กรผ่านการรับรองมาตรฐาน ISO/IEC 27001 ISMS โดยไม่มีข้อบกพร่องสำคัญ (zero major non-conformities) รวมถึงการวางระบบ Automated Patch Management และดูแลการทำ Server Virtualization" data-en="Results-driven IT Manager and IT Security Professional with over 15 years of comprehensive experience in IT infrastructure management, cybersecurity governance, and technical operations. Proven track record leading ISO/IEC 27001 ISMS certification audits with zero major non-conformities, implementing automated patch management, and overseeing server virtualization.">IT Manager และ IT Security Professional ที่มีประสบการณ์กว่า 15 ปี ด้านการบริหารโครงสร้างพื้นฐาน IT, การกำกับดูแลความปลอดภัยไซเบอร์ (Cybersecurity Governance) และงานปฏิบัติการด้านเทคนิค มีผลงานที่โดดเด่นในการนำองค์กรผ่านการรับรองมาตรฐาน ISO/IEC 27001 ISMS โดยไม่มีข้อบกพร่องสำคัญ (zero major non-conformities) รวมถึงการวางระบบ Automated Patch Management และดูแลการทำ Server Virtualization</p>
       <p class="i18n" data-th="ถนัดด้านการบริหารทีม การบริหารจัดการ Vendor การวางแผนความต่อเนื่องทางธุรกิจ (BCP/DRP) และการปฏิบัติตามข้อกำหนดด้านกฎหมาย เช่น PDPA" data-en="Adept at team leadership, vendor management, business continuity planning (BCP/DRP), and regulatory compliance including PDPA.">ถนัดด้านการบริหารทีม การบริหารจัดการ Vendor การวางแผนความต่อเนื่องทางธุรกิจ (BCP/DRP) และการปฏิบัติตามข้อกำหนดด้านกฎหมาย เช่น PDPA</p>
     </section>
 
-    <section class="skills">
+    <section class="skills reveal">
       <div class="section-label i18n" data-th="ทักษะ" data-en="Skills">ทักษะ</div>
 
       <div class="skill-group">
@@ -369,7 +432,7 @@
       </div>
     </section>
 
-    <section class="projects">
+    <section class="projects reveal">
       <div class="section-label i18n" data-th="โปรเจคที่ทำสำเร็จ" data-en="Selected Projects">โปรเจคที่ทำสำเร็จ</div>
 
       <div class="log-entry">
@@ -405,7 +468,7 @@
       </div>
     </section>
 
-    <section class="contact">
+    <section class="contact reveal">
       <div class="section-label i18n" data-th="ช่องทางติดต่อ" data-en="Contact">ช่องทางติดต่อ</div>
       <div class="contact-grid">
         <div class="contact-card">
@@ -430,6 +493,50 @@
   </footer>
 
   <script>
+    // Terminal typing effect
+    var terminalLines = {
+      th: "whoami → IT Manager และ IT Security Professional | Bangkok, TH",
+      en: "whoami → IT Manager & IT Security Professional | Bangkok, TH"
+    };
+    function typeTerminal(lang){
+      var el = document.getElementById('typedText');
+      var text = terminalLines[lang] || terminalLines.th;
+      var i = 0;
+      if(window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+        el.textContent = text;
+        return;
+      }
+      el.textContent = '';
+      (function step(){
+        if(i <= text.length){
+          el.textContent = text.slice(0, i);
+          i++;
+          setTimeout(step, 32);
+        }
+      })();
+    }
+    typeTerminal('th');
+
+    // Scroll reveal
+    (function(){
+      var targets = document.querySelectorAll('.reveal');
+      if(!('IntersectionObserver' in window)){
+        targets.forEach(function(t){ t.classList.add('visible'); });
+        return;
+      }
+      var observer = new IntersectionObserver(function(entries){
+        entries.forEach(function(entry){
+          if(entry.isIntersecting){
+            entry.target.classList.add('visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12 });
+      targets.forEach(function(t){ observer.observe(t); });
+    })();
+  </script>
+
+  <script>
     function setLang(lang){
       document.querySelectorAll('.i18n').forEach(function(el){
         el.innerHTML = el.getAttribute('data-' + lang);
@@ -438,6 +545,7 @@
       btn.dataset.current = lang;
       btn.textContent = lang === 'th' ? 'EN' : 'TH';
       document.documentElement.lang = lang;
+      typeTerminal(lang);
     }
     document.getElementById('langToggle').addEventListener('click', function(){
       var current = this.dataset.current || 'th';
